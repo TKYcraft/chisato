@@ -86,7 +86,7 @@ GEM
     connection_pool (3.0.2)
     crass (1.0.8)
     date (3.6.0)
-    debug (1.11.1)
+    debug (1.11.2)
       irb (~> 1.10)
       reline (>= 0.3.8)
     diff-lcs (1.6.2)
@@ -149,7 +149,7 @@ GEM
       method_source (~> 1.0)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
-    psych (5.5.0)
+    psych (5.5.2)
       date
       stringio
     puma (8.1.3)
